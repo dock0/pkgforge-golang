@@ -1,2 +1,2 @@
-FROM ghcr.io/dock0/pkgforge:v1.0.24
+FROM ghcr.io/dock0/pkgforge:v1.0.25
 RUN pacman -S --needed --noconfirm go zip
